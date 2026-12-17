@@ -1,0 +1,9 @@
+{
+  "train": "demo/train.csv",
+  "test": "demo/test.csv",
+  "wiki_data": "demo/corpus.txt",
+  "word_embedding_dense": false,
+  "vocabulary_size": 100,
+  "window_size": 5,
+  "max_lines": 100
+}

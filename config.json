@@ -1,0 +1,9 @@
+{
+  "train": "data/nrc-valence-scores.trn.csv",
+  "test": "data/nrc-valence-scores.tst.csv",
+  "wiki_data": "data/en.wikipedia2018.10M.txt",
+  "word_embedding_dense": true,
+  "vocabulary_size": 10000,
+  "window_size": 5,
+  "max_lines": 7000000
+}

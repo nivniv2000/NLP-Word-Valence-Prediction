@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.idea/
+.idea_backup/
+.vscode/
+
+# Cached data
+cache/
+*.pkl
+
+# External datasets
+data/*.txt
+data/*.csv
+
+# Pre-trained models
+*.bin
+*.model
+*.vec
