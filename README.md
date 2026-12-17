@@ -62,11 +62,11 @@ NLP-Word-Valence-Prediction/
 
 └── demo/
 
-&#x20;   ├── corpus.txt
+         ├── corpus.txt
 
-&#x20;   ├── train.csv
+         ├── train.csv
 
-&#x20;   └── test.csv
+         └── test.csv
 
 ```
 
